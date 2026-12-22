@@ -25,7 +25,7 @@ Hi there! I'm Josh, a Full Stack Software Engineer who loves tinkering with code
 - Embedded systems and FPGA development 
 
 - 💬 Ask me about:  
-  - React ⚛️  
+  - React | NextJS ⚛️  
   - Express 🧪  
 
 - 📫 How to reach me:  
