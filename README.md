@@ -84,7 +84,7 @@ A simple starter project using **TypeScript** to explore REST API fundamentals.
 
 ## 📈 GitHub Stats
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=Josh-D18&theme=radical&hide_border=true)  
+[![Josh-D18's GitHub Stats](https://www.githubstats.tech/api/card?username=Josh-D18&theme=github&size=default&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=0&show_year=1&show_top_repo=0&show_profile=0&show_top_percent=1&contrib_stars=1)](https://www.githubstats.tech)
 
 
 ---
