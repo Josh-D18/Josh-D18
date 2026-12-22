@@ -11,7 +11,8 @@
 
 Hi there! I'm Josh, a Full Stack Software Engineer who loves tinkering with code, building unique projects, and always pushing to learn something new. Whether it's front-end magic or back-end logic, I'm always coding with passion and curiosity.
 
-- 🔭 I’m currently working on- Melvin | A sports analytics platform for matchup research, player projections, and game simulations.
+🔭 I’m currently working on
+- Melvin | A sports analytics platform for matchup research, player projections, and game simulations.
 - Sense | A personal finance app that helps people decide which bills to pay, when to pay them, and how much to set aside.
 - Zepli Logistics | A white-label transportation management system for managing shipments, dispatching drivers, and tracking deliveries.
   
