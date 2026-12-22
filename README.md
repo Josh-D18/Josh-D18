@@ -15,7 +15,8 @@ Hi there! I'm Josh, a Full Stack Software Engineer who loves tinkering with code
 - Sense | A personal finance app that helps people decide which bills to pay, when to pay them, and how much to set aside.
 - Zepli Logistics | A white-label transportation management system for managing shipments, dispatching drivers, and tracking deliveries.
 
-- 🌱 I’m currently exploring- Quantitative modelling and statistical analysis
+
+🌱 I’m currently exploring- Quantitative modelling and statistical analysis
 - Distributed systems and data engineering
 - Machine learning and predictive analytics
 - Embedded systems and FPGA development 
